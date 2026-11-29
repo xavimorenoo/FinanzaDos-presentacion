@@ -1,3 +1,5 @@
+**Español** · [English](README.en.md)
+
 ![FinanzaDos. Una visión clara del dinero en casa. Resumen mensual en ordenador y gastos compartidos en móvil.](portada.png)
 
 Desarrollé **FinanzaDos** para que dos personas puedan gestionar un presupuesto común y conservar la privacidad de sus cuentas personales. La aplicación permite saber cuánto queda para el resto del mes, qué pagos se acercan y si alguien ha adelantado dinero para el hogar.
